@@ -19,7 +19,7 @@ def loop(
     version: bool = typer.Option(False, "--version", "-v"),
 ) -> tuple[str, float]:
     if version:
-        version_ = importlib.metadata.version("wcgw")
+        version_ = importlib.metadata.version("iflow-mcp_wcgw")
         print(f"wcgw version: {version_}")
         exit()
     if claude:

@@ -21,7 +21,7 @@ def app(
 ) -> None:
     """Main entry point for the package."""
     if version:
-        version_ = importlib.metadata.version("wcgw")
+        version_ = importlib.metadata.version("iflow-mcp_wcgw")
         print(f"wcgw version: {version_}")
         raise typer.Exit()
 
